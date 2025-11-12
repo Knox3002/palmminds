@@ -1,0 +1,16 @@
+fastapi
+uvicorn[standard]
+python-multipart
+pydantic
+sqlalchemy
+alembic
+redis
+requests
+python-dotenv
+PyPDF2
+sentence-transformers
+transformers
+pinecone-client
+qdrant-client
+python-dotenv
+typing-extensions
